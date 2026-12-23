@@ -9,7 +9,7 @@ const config = {
 };
 
 let app: FirebaseApp | null = null;
-let auth: Auth = null as unknown as Auth;
+let auth: Auth = { currentUser: null } as unknown as Auth;
 let db: Firestore = null as unknown as Firestore;
 
 if (config.apiKey) {

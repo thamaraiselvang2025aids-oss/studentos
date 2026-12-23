@@ -447,6 +447,7 @@ export default function App() {
 
   // Listen for real Firebase auth session
   useEffect(() => {
+    if (!(auth as any)?.app) return;
     const unsubscribe = onAuthStateChanged(auth, async (firebaseUser) => {
       if (firebaseUser) {
         try {
